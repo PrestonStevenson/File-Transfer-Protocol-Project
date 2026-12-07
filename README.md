@@ -1,5 +1,8 @@
-This project is a simple File Transfer Protocol using a file sharing system. 
-It's been implemented using Python and uses TCP sockets. 
+This project is a simple File Transfer Protocol using a file sharing system from CSC 138 - Computer Network Fundamentals. 
+This project assignment gave the guidelines on what needs to implemented for the server and client files.
+  Example: Server file must only accept TCP clients and execute only known commands that the client sends.
+           Client must connect with the server with TCP connection and double check that file size matches with server's after download is complete.
+This project has been implemented using Python and uses TCP sockets. 
 There's a central server that stores shared files, and the client connects to the server to browse and download files.
 
 ftpserver.py:
