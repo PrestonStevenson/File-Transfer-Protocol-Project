@@ -1,4 +1,5 @@
-This project is a simple File Transfer Protocol using a file sharing system from CSC 138 - Computer Network Fundamentals. 
+This is a course project from Computer Network Fundamentals
+This project is a simple File Transfer Protocol using a file sharing system.
 This project assignment gave the guidelines on what needs to implemented for the server and client files.
   Example: Server file must only accept TCP clients and execute only known commands that the client sends.
            Client must connect with the server with TCP connection and double check that file size matches with server's after download is complete.
